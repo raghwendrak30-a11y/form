@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: blue;
+            color: thistle;
+        }
+        header {
+            background-color: black;
+            color: red;
+            padding: 1em;
+            text-align: center;
+        }
+        main {
+            padding: 2em;
+        }
+        form {
+            width: 50%;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border: 2px solid black;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 1);
+        }
+        input , textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+        }
+        button[type="submit"] {
+            background-color: green;
+            color: rgb(204, 181, 181);
+            padding: 10px 20px;
+            border: 0px solid red;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button[type="reset"] {
+            background-color: rgb(76, 109, 13);
+            color: white;
+            padding: 10px 20px;
+            border: 0px solid rgb(8, 30, 101);
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>REGISTRATION FORM</h1>
+    </header>
+    <main>
+        <form action="regform.html" method="post">
+            <label for="fname">Full Name:</label><br>
+            <input type="text" id="fname" name="fname"><br>
+            
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br>
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password"><br>
+             <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"><br><br>
+            <label for="gender">Gender:</label><br>
+            <select name="gender" id="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option> <br>
+              
+
+            </select>
+            <br>
+            <label for="COUNTRY">Country:</label><br>
+            <select name="country" id="country">
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="australia">Australia</option>
+            </select><br><br>
+            <label for="STATE">STATE:</label><br>
+            <select name="state" id="state">
+                <option value="maharashtra">Maharashtra</option>
+                <option value="
+                DELHI">DELHI</option>
+                <option value="JHARKHAND">JHARKHAND</option>
+                <option value="BIHAR">BIHAR</option>
+            </select><br><br>
+            <input type="submit" value="Submit">
+            <button type="reset">Reset</button>
+            
+            
+        </form>
+    </main>
+    
+</body>
+</html>
